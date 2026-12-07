@@ -14,3 +14,4 @@
 | | | nvidia/Gemma-4-26B-A4B-NVFP4 | |
 | LiquidAI/LFM3-1.7B | | |
 | | | RecursiveSI/flint | |
+| | | | Qwen4-35B-A3B-Compact |
